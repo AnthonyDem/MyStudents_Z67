@@ -86,7 +86,7 @@ elif 13 <= age < 20:
     print('The person is a teenager')
 elif 20 <= age < 65:
     print('The person is a adult')
-elif 20 <= age < 65:
+elif age >= 65:
     print('The person is a elder')
 else:
     print('Cheating is bad! Enter correct age number next!')
