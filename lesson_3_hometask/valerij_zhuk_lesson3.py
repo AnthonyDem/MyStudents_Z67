@@ -3,8 +3,8 @@
 
 numbers = [123, 45, 78, 90, 2, 45]
 number_sum = 0
-for s in numbers:
-    number_sum += s
+for number in numbers:
+    number_sum += number
 print(number_sum)
 print(sum(numbers), "\n")
 
@@ -13,8 +13,9 @@ print(sum(numbers), "\n")
 
 numbers2 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 number_sum_even = 0
-for s in range(0, len(numbers2)+1, 2):
-    number_sum_even += s
+for number in numbers2:
+    if number % 2 == 0:
+        number_sum_even += number
 print(number_sum_even, "\n")
 
 ## Task #3:
@@ -24,8 +25,7 @@ sample_tuple = (17, 'hello', 25, '%%%%', 'seven', 1, 2, 3, 1000)
 sample_tuple_int_sum = 0
 for s in range(len(sample_tuple)):
     if type(sample_tuple[s]) == int:
-        sample_tuple_int_sum += sample_tuple[s]
-print(sample_tuple_int_sum, "\n")
+        print(sample_tuple[s])
 
 ## Task #4: Note - read about enumerate()
 ### Apply enumerate() function and print elements in a tuple
@@ -58,6 +58,7 @@ fruits_list_lower = [n.lower() for n in fruits_list]
 fruits_sum = 0
 for key in fruits_lower:
     if key in fruits_list_lower:
+        print(fruits_lower[key])
         fruits_sum += fruits_lower[key]
 print(fruits_sum)
 
@@ -67,8 +68,8 @@ print(fruits_sum)
 names = ['Zhuk', 'Dorian', 'House', 'Cox']
 dr = 'Dr.'
 names_dr = []
-for x in names:
-    names_dr.append(dr + x)
+for name in names:
+    names_dr.append(dr + name)
 print(names_dr, "\n")
 
 ## Task #9:
