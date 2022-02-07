@@ -1,0 +1,63 @@
+#Task1
+
+chars = [1,2,3,4,5]
+print(sum(chars))
+
+#Task2
+
+chars2 = [1,2,3,4,5,6,7,8,9,10]
+sum_chars2 = 0
+for x in chars2:
+    if x%2==0:
+        sum_chars2+=x
+print("Сумма четных чисел", sum_chars)
+
+#Task3
+
+chars3 = (1, 'polina', 4, 357, 9, 'nikanovich', 4)
+for num in chars3:
+    if isinstance(num, int):
+        print(num)
+
+#Task4
+
+data = [1,2,3,4,5,6]
+for num, val in enumerate(data,1):
+    print(str(num)+'-ое значение равно '+ str(val))
+
+#Task5
+
+dictionary = {'name':'Polina', 'nikcname':'Povsyy'}
+for key in dictionary:
+    print (key)
+
+#Task6
+
+dictionary = {'name':'Polina', 'nikcname':'Povsyy'}
+for key in dictionary:
+    print (key, '->', dictionary[key])
+
+#Task7
+
+fruits = {"apple" : 9, "banana" : 3, "pineapple" : 18}
+fruits_list = ['apple', 'mango', 'melon', 'banana', 'pineapple', 'orange']
+for fruit in fruits_list:
+    if fruit in fruits:
+        print(fruit + '->' + str(fruits[fruit]))
+
+#Task8
+
+names = ['Polina', 'Mike', 'Artyom', 'Olga']
+names_2=[]
+for name in names:
+    names_2.append('Dr.'+name)
+    print(names_2)
+
+#Task9
+
+number_1 = range(0,1001)
+for num in number_1:
+    if num%8==0:
+        print(num)
+
+#Task10
