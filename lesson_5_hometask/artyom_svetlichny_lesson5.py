@@ -41,8 +41,7 @@ def decorator_check_length(func):
     @wraps(func)
     def wrapper(check_list):
         new_list_users = filter(lambda values: len(values) > 4, check_list)
-        for item in new_list_users:
-            print(f"{item}")
+        func(new_list_users)
 
     return wrapper
 
