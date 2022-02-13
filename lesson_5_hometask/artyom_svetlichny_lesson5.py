@@ -62,17 +62,13 @@ MEMO = {}
 def memoized_decorator(func):
     @wraps(func)
     def wrapper(first_argument, second_argument):
-        if MEMO.get(func.__name__) is not None:
-            # argument can be obtained immediately MEMO.get(func.__name__)[]
-            list_arguments = MEMO.get(func.__name__)
-            print(f"First argument from dict : {list_arguments[0]}, second argument from dict: {list_arguments[1]}")
-            print(f"Result: {func(list_arguments[0], list_arguments[1])}")
-            return func(list_arguments[0], list_arguments[1])
+        key_dict = func.__name__ + str(first_argument) + str(second_argument)
+        if MEMO.get(key_dict) is not None:
+            print(f"Result from dict: {MEMO.get(key_dict)}")
+            return MEMO.get(key_dict)
         else:
-            print(f"First argument : {first_argument}, second argument: {second_argument}")
-            MEMO[func.__name__] = [first_argument]
-            MEMO[func.__name__].append(second_argument)
-            print(f"Result: {func(first_argument, second_argument)}")
+            MEMO[key_dict] = func(first_argument, second_argument)
+            print(f"Result from func: {func(first_argument, second_argument)}")
             return func(first_argument, second_argument)
 
     return wrapper
@@ -89,7 +85,8 @@ def divide_numbers(first_argument: Union[int, float], second_argument: Union[int
 
 
 multiply_numbers(2, 4)
-multiply_numbers(2, 2)
+multiply_numbers(2, 4)
 
 divide_numbers(4, 2)
-divide_numbers(48, 2)
+divide_numbers(8, 4)
+divide_numbers(8, 4)
