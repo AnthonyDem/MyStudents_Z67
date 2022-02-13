@@ -61,15 +61,15 @@ MEMO = {}
 
 def memoized_decorator(func):
     @wraps(func)
-    def wrapper(first_argument, second_argument):
-        key_dict = func.__name__ + str(first_argument) + str(second_argument)
+    def wrapper(*args, **kwargs):
+        key_dict = func.__name__ + str(args) + str(kwargs)
         if MEMO.get(key_dict) is not None:
             print(f"Result from cache: {MEMO.get(key_dict)}")
             return MEMO.get(key_dict)
         else:
-            MEMO[key_dict] = func(first_argument, second_argument)
-            print(f"Result from func: {func(first_argument, second_argument)}")
-            return func(first_argument, second_argument)
+            MEMO[key_dict] = func(*args, **kwargs)
+            print(f"Result from func: {func(*args, **kwargs)}")
+            return func(*args, **kwargs)
 
     return wrapper
 
