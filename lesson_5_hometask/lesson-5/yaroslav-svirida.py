@@ -69,12 +69,9 @@ MEMO = {}
 def decor (func):
 
     def wripper(*args):
-        if args in MEMO:
-            print(MEMO)
 
-        else:
-            func(*args)
-            MEMO[func.__name__] = args
+        func(*args)
+        MEMO[f'{func.__name__}'] = func(*args)
         print(MEMO)
 
     return wripper
@@ -83,12 +80,12 @@ def decor (func):
 @decor
 def multiply (a,b):
     c = a * b
-
-
+    return c
 
 @decor
 def divide (a,b):
     c = a / b
+    return c
 
 
 
