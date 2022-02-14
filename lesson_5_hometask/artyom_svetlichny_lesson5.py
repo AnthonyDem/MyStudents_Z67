@@ -67,9 +67,10 @@ def memoized_decorator(func):
             print(f"Result from cache: {MEMO.get(key_dict)}")
             return MEMO.get(key_dict)
         else:
-            MEMO[key_dict] = func(*args, **kwargs)
-            print(f"Result from func: {func(*args, **kwargs)}")
-            return func(*args, **kwargs)
+            result_function = func(*args, **kwargs)
+            MEMO[key_dict] = result_function
+            print(f"Result from func: {result_function}")
+            return result_function
 
     return wrapper
 
