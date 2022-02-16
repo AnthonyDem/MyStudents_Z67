@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c365d487-68df-4bbe-a82c-da426a603ce2" name="Changes" comment="">
+    <list default="true" id="c365d487-68df-4bbe-a82c-da426a603ce2" name="Changes" comment="add new func print">
       <change beforePath="$PROJECT_DIR$/merge_conflict/merge_conflict.py" beforeDir="false" afterPath="$PROJECT_DIR$/merge_conflict/merge_conflict.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -207,7 +207,7 @@
       <workItem from="1643616720559" duration="626000" />
       <workItem from="1643617356670" duration="3037000" />
       <workItem from="1643624359079" duration="2553000" />
-      <workItem from="1645034974129" duration="1103000" />
+      <workItem from="1645034974129" duration="1822000" />
     </task>
     <task id="LOCAL-00001" summary="Создавали переменные, меняли значение переменной по ключу, выполняли математические операции с переменными">
       <created>1643619392551</created>
@@ -216,7 +216,21 @@
       <option name="project" value="LOCAL" />
       <updated>1643619392551</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="add new func print">
+      <created>1645036117386</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1645036117386</updated>
+    </task>
+    <task id="LOCAL-00003" summary="add new func print">
+      <created>1645036286667</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1645036286667</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -247,7 +261,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Создавали переменные, меняли значение переменной по ключу, выполняли математические операции с переменными" />
-    <option name="LAST_COMMIT_MESSAGE" value="Создавали переменные, меняли значение переменной по ключу, выполняли математические операции с переменными" />
+    <MESSAGE value="add new func print" />
+    <option name="LAST_COMMIT_MESSAGE" value="add new func print" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/z67$main.coverage" NAME="main Coverage Results" MODIFIED="1643221461916" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />

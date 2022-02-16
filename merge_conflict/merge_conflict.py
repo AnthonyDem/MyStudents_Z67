@@ -32,4 +32,5 @@ result = calculator + 4
 print(result)
 
 
-print("Hello new  z 67")
+print("Hello new grupp z 67")
+print("I don't undenstent git help please")
