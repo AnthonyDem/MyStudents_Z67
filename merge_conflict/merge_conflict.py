@@ -42,3 +42,4 @@ def do_twice(func):
 def matem(*args,**kwargs):
     print(args, kwargs)
 matem(123)
+matem(23)
