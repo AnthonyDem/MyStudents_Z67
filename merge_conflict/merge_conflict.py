@@ -49,5 +49,5 @@ users = {"German": 25, "Denis": 22}
 
 
 for i in "python":
-    print(i)
-exit()
+    n = i*2
+    print(n)
