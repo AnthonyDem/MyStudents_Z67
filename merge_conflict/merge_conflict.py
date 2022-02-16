@@ -35,3 +35,11 @@ calculator.multiply()
 print(calculator)
 result = calculator + 4
 print(result)
+
+
+def plus(self):
+    result = self.first_digit + self.second_digit
+    self.method_name_result["plus"] = result
+    return result
+
+plus(1+2)
