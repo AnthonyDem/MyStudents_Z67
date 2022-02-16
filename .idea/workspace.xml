@@ -3,7 +3,9 @@
   <component name="ChangeListManager">
     <list default="true" id="c365d487-68df-4bbe-a82c-da426a603ce2" name="Changes" comment="Создавали переменные, меняли значение переменной по ключу, выполняли математические операции с переменными">
       <changelist_data name="https://github.com/Kseniya2801/Z67/tree/lesson-1-main/lesson_1_hometask" email="" />
-      <change afterPath="$PROJECT_DIR$/lesson_1_hometask/lesson1-Kseniya_Konon.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/l4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lesson4" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lesson_5_hometask/lesson5/lesson5_kris_romanyuk.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -27,7 +29,7 @@
     </option>
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="1" />
+        <entry key="$PROJECT_DIR$" value="merge-conflict-main" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -44,6 +46,9 @@
     <option name="stateVersion" value="1" />
   </component>
   <component name="ProjectId" id="24FHKUq4lQH2DUWhFh4VBUzkqh1" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -52,7 +57,7 @@
     <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/../test/main.py" />
+    <property name="last_opened_file_path" value="$USER_HOME$/Загрузки/Telegram Desktop/README (10).md" />
     <property name="settings.editor.selected.configurable" value="preferences.customizations" />
   </component>
   <component name="RunManager" selected="Python.lesson2TMS">
@@ -123,19 +128,19 @@
       <method v="2" />
     </configuration>
     <configuration name="lesson2TMS" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="pythonProject1" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
       <envs>
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
-      <option name="SDK_HOME" value="C:\Users\Ксения\PycharmProjects\test\venv\Scripts\python.exe" />
+      <option name="SDK_HOME" value="$PROJECT_DIR$/../pythonProject/venv/bin/python" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../test" />
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="C:\Users\Ксения\PycharmProjects\test\lesson2TMS.py" />
+      <option name="SCRIPT_NAME" value="C:/Users/Ксения/PycharmProjects/test/lesson2TMS.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -243,7 +248,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="lesson-1-Kseniya_Konon" />
+                        <option value="lesson-5-Kris-Romanyuk" />
                       </list>
                     </value>
                   </entry>
@@ -268,13 +273,5 @@
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
-  </component>
-  <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/lesson1_Kseniya_Konon_py$main__1_.coverage" NAME="main (1) Coverage Results" MODIFIED="1643655368915" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../test" />
-    <SUITE FILE_PATH="coverage/z67$lesson1.coverage" NAME="lesson1 Coverage Results" MODIFIED="1643223655448" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Z67$lesson1_Kseniya_Konon.coverage" NAME="lesson1-Kseniya_Konon Coverage Results" MODIFIED="1643628891034" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$USER_HOME$/Desktop/Новая папка" />
-    <SUITE FILE_PATH="coverage/z67$main.coverage" NAME="main Coverage Results" MODIFIED="1643221461916" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/lesson1_Kseniya_Konon_py$lesson1_Kseniya_Konon.coverage" NAME="lesson1-Kseniya_Konon Coverage Results" MODIFIED="1643629796720" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/lesson_1_hometask" />
-    <SUITE FILE_PATH="coverage/z67$.coverage" NAME="новый Coverage Results" MODIFIED="1643616099480" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$USER_HOME$/Desktop/Новая папка" />
   </component>
 </project>

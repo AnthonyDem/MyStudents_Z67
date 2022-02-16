@@ -1,0 +1,9 @@
+#task 1
+
+def print_list(users: list) -> None:
+    for user in users:
+        print(user)
+
+users = ['Anthony', Kristina']
+print_list(users)
+
