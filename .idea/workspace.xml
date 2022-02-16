@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="c365d487-68df-4bbe-a82c-da426a603ce2" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/merge_conflict/merge_conflict.py" beforeDir="false" afterPath="$PROJECT_DIR$/merge_conflict/merge_conflict.py" afterDir="false" />
