@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c365d487-68df-4bbe-a82c-da426a603ce2" name="Changes" comment="add new func print2">
+    <list default="true" id="c365d487-68df-4bbe-a82c-da426a603ce2" name="Changes" comment="func for">
       <change beforePath="$PROJECT_DIR$/merge_conflict/merge_conflict.py" beforeDir="false" afterPath="$PROJECT_DIR$/merge_conflict/merge_conflict.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -207,7 +207,7 @@
       <workItem from="1643616720559" duration="626000" />
       <workItem from="1643617356670" duration="3037000" />
       <workItem from="1643624359079" duration="2553000" />
-      <workItem from="1645034974129" duration="2187000" />
+      <workItem from="1645034974129" duration="2882000" />
     </task>
     <task id="LOCAL-00001" summary="Создавали переменные, меняли значение переменной по ключу, выполняли математические операции с переменными">
       <created>1643619392551</created>
@@ -237,7 +237,28 @@
       <option name="project" value="LOCAL" />
       <updated>1645036807474</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="add new func for">
+      <created>1645037179877</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1645037179877</updated>
+    </task>
+    <task id="LOCAL-00006" summary="exit">
+      <created>1645037374798</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1645037374798</updated>
+    </task>
+    <task id="LOCAL-00007" summary="func for">
+      <created>1645037440979</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1645037440979</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -270,7 +291,10 @@
     <MESSAGE value="Создавали переменные, меняли значение переменной по ключу, выполняли математические операции с переменными" />
     <MESSAGE value="add new func print" />
     <MESSAGE value="add new func print2" />
-    <option name="LAST_COMMIT_MESSAGE" value="add new func print2" />
+    <MESSAGE value="add new func for" />
+    <MESSAGE value="exit" />
+    <MESSAGE value="func for" />
+    <option name="LAST_COMMIT_MESSAGE" value="func for" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/z67$main.coverage" NAME="main Coverage Results" MODIFIED="1643221461916" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />

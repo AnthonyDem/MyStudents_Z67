@@ -54,6 +54,7 @@ for i in "python":
     n = i*2
     print(n)
 
+print("work with git ezu")
 
 def sum_numbers(text: str) -> int:
     list_sum = text.split()
