@@ -30,3 +30,4 @@ calculator.multiply()
 print(calculator)
 result = calculator + 4
 print(result)
+print('hello')
