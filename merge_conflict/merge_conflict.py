@@ -22,7 +22,12 @@ class SimpleMultiply:
     def __str__(self):
         return f"Result of last division is {self.method_name_result['divide'] if self.method_name_result.get('divide') else ''} " \
                f"and multiply is {self.method_name_result['multiply'] if self.method_name_result.get('multiply') else ''}"
-    
+
+    def plus(self):
+        result = self.first_digit + self.second_digit
+        self.method_name_result["plus"] = result
+        return result
+
     
     
 calculator = SimpleMultiply(4,5)
@@ -34,3 +39,13 @@ print(result)
 
 print("Hello new grupp z 67")
 print("I don't undenstent git help please")
+
+
+
+
+
+def sum_function(argruturu, fjsjdf):
+     res = 5
+     res_2 = 4
+     wtf = res * res_2
+users = {"German": 25, "Denis": 22}
