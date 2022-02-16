@@ -38,6 +38,9 @@ def sum_function(argruturu, fjsjdf):
      wtf = res * res_2
 
 
+users = {"German": 25, "Denis": 22}
+
+
 def sum_numbers(text: str) -> int:
     list_sum = text.split()
     edt_list = list(filter(lambda x: x.isdigit(), list_sum))
