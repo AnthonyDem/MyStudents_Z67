@@ -42,3 +42,4 @@ def sum_function(argruturu, fjsjdf):
 git_push = 4
 
 commit_yura = 4
+commit_yura2 = 5
