@@ -24,10 +24,19 @@ class SimpleMultiply:
                f"and multiply is {self.method_name_result['multiply'] if self.method_name_result.get('multiply') else ''}"
     
     
+    
 calculator = SimpleMultiply(4,5)
 calculator.multiply()
 print(calculator)
 result = calculator + 4
 print(result)
 
+
+
+
+
+def sum_function(argruturu, fjsjdf):
+     res = 5
+     res_2 = 4
+     wtf = res * res_2
 users = {"German": 25, "Denis": 22}
