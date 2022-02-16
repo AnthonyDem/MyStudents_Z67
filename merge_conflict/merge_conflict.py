@@ -31,4 +31,12 @@ print(calculator)
 result = calculator + 4
 print(result)
 
+
+
+
+
+def sum_function(argruturu, fjsjdf):
+     res = 5
+     res_2 = 4
+     wtf = res * res_2
 git_push = 4
