@@ -41,11 +41,12 @@ print("Hello new grupp z 67")
 print("I don't undenstent git help please")
 
 
-
-
-
 def sum_function(argruturu, fjsjdf):
      res = 5
      res_2 = 4
      wtf = res * res_2
 users = {"German": 25, "Denis": 22}
+
+
+for i in "python":
+    print(i)
