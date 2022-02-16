@@ -22,7 +22,9 @@ class SimpleMultiply:
     def __str__(self):
         return f"Result of last division is {self.method_name_result['divide'] if self.method_name_result.get('divide') else ''} " \
                f"and multiply is {self.method_name_result['multiply'] if self.method_name_result.get('multiply') else ''}"
-    
+
+    def __len__(self):
+        pass
     
     
 calculator = SimpleMultiply(4,5)
