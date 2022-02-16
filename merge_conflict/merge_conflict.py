@@ -46,3 +46,6 @@ def sum_function(argruturu, fjsjdf):
      res_2 = 4
      wtf = res * res_2
 users = {"German": 25, "Denis": 22}
+
+kirill = True
+fifif= 9699
