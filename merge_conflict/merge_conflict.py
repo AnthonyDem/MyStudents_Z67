@@ -30,3 +30,15 @@ calculator.multiply()
 print(calculator)
 result = calculator + 4
 print(result)
+
+def do_twice(func):
+    def wrapper_do_twice(*args, **kwargs):
+        print('начало операции')
+        func(*args, **kwargs)
+        print('а это, результат')
+    return wrapper_do_twice
+
+@ do_twice
+def matem(*args,**kwargs):
+    print(args, kwargs)
+matem(123)
