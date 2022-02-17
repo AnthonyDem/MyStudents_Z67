@@ -31,6 +31,16 @@ print(calculator)
 result = calculator + 4
 print(result)
 
+
+def sum_function(argruturu, fjsjdf):
+     res = 5
+     res_2 = 4
+     wtf = res * res_2
+
+
+users = {"German": 25, "Denis": 22}
+
+
 def sum_numbers(text: str) -> int:
     list_sum = text.split()
     edt_list = list(filter(lambda x: x.isdigit(), list_sum))
