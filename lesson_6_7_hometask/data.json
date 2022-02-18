@@ -1,0 +1,6 @@
+[
+  {"id":8330,"bot":595,"name":"Company 4","participants":0,"runs":0,"interactions":0,"runs_per_pipeline_user":0,"text":"lol","ctr":0,"share_type":0,"full_url":"https://api.whatsapp.com/send?phone=375291865951&text=lol","qr_code":null,"to_flow":90088,"flow_name":"xxxxx(1)"},
+  {"id":8329,"bot":595,"name":"CompanyTest","participants":0,"runs":0,"interactions":0,"runs_per_pipeline_user":0,"text":"kfkdkfd","ctr":0,"share_type":0,"full_url":"https://api.whatsapp.com/send?phone=375291865951&text=kfkdkfd","qr_code":null,"to_flow":90088,"flow_name":"xxxxx(1)"},
+  {"id":8123,"bot":595,"name":"Test 23","participants":0,"runs":0,"interactions":0,"runs_per_pipeline_user":0,"text":"dsdsd","ctr":0,"share_type":1,"full_url":null,"qr_code":"https://backend.botconversa.com.br/media/595/ads_sources/Test_23_6EFX8GS.png","to_flow":90087,"flow_name":"xxxxx"},
+  {"id":8121,"bot":595,"name":"TestCompany","participants":0,"runs":0,"interactions":0,"runs_per_pipeline_user":0,"text":"fdfdfd","ctr":0,"share_type":0,"full_url":"https://api.whatsapp.com/send?phone=375291865951&text=fdfdfd","qr_code":null,"to_flow":90088,"flow_name":"xxxxx(1)"}
+]
