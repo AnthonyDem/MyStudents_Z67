@@ -55,3 +55,4 @@ for i in range(78):
     print(i)
 
 f = 5
+print(f)
