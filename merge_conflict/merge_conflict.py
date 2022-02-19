@@ -49,3 +49,7 @@ users = {"German": 25, "Denis": 22}
 
 kirill = True
 fifif= 9699
+
+a = 78
+for i in range(78):
+    print(i)
