@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="fee09b0f-ab3c-41e7-a529-55e4eb75be17" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/lesson_5_hometask/lesson5/lesson5_kris_romanyuk.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_5_hometask/lesson5/lesson5_kris_romanyuk.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/merge_conflict/merge_conflict.py" beforeDir="false" afterPath="$PROJECT_DIR$/merge_conflict/merge_conflict.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="KrisRomanyuk" />
+      </list>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="TaskManager">
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
