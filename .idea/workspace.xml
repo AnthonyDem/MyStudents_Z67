@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="1d075a50-d963-49ff-99b8-aa07594e2d23" name="Changes" comment="Создавали переменные, меняли значение переменной по ключу, выполняли математические операции с переменными">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Z67.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_1_hometask/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_1_hometask/aleksei_podilo_lesson1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_1_hometask/artyom_svetlichny_lesson1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_1_hometask/denis_biryukov_lesson1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_1_hometask/german_usovich_lesson1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_1_hometask/kris_romanyuk_lesson1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_1_hometask/lesson-1-yaroslav.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_1_hometask/polina_nikanovich_lesson1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_1_hometask/valerij_zhuk_lesson1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_1_hometask/yura_samanenko_lesson1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_2_hometask/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_3_hometask/Lesson3_Aksiutsin_Andrei.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_3_hometask/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_3_hometask/artyom_svetlichny_lesson3.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_3_hometask/denis_biryukov_lesson3.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_3_hometask/kris_romanyuk_lesson3.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_3_hometask/lesson-3-PolinaNikanovich" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_3_hometask/lesson-3/lesson-3-yaroslav-svirida.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_3_hometask/lesson_3_usovich_german.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="PropertiesComponent">
+    <property name="settings.editor.selected.configurable" value="org.jetbrains.plugins.github.ui.GithubSettingsConfigurable" />
+  </component>
+  <component name="TaskManager">
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Z67$lesson1_Kseniya_Konon.coverage" NAME="lesson1-Kseniya_Konon Coverage Results" MODIFIED="1643619897634" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$USER_HOME$/Desktop/Новая папка" />
+    <SUITE FILE_PATH="coverage/z67$main.coverage" NAME="main Coverage Results" MODIFIED="1643221461916" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/z67$lesson1.coverage" NAME="lesson1 Coverage Results" MODIFIED="1643223655448" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/z67$.coverage" NAME="новый Coverage Results" MODIFIED="1643616099480" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$USER_HOME$/Desktop/Новая папка" />
+  </component>
+</project>
