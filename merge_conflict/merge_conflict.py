@@ -30,7 +30,3 @@ calculator.multiply()
 print(calculator)
 result = calculator + 4
 print(result)
-
-def is_adult(age):
-    return age >= 18
-ages = [14,18,21,25]
