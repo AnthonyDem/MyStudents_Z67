@@ -23,8 +23,13 @@ def vegetables(fn):
         fn()
     return mean
 
-sandwich = vegetables(bread)
-sandwich()
+#sandwich = vegetables(bread)
+#sandwich()
 
-print("go")
+@vegetables
+def bread():
+    print("===== bread")
+bread()
+
+
 
