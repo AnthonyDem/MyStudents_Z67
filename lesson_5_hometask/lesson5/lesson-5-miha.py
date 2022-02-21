@@ -25,3 +25,6 @@ def vegetables(fn):
 
 sandwich = vegetables(bread)
 sandwich()
+
+print("go")
+
